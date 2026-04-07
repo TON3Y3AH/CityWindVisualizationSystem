@@ -1,0 +1,13 @@
+# Local working artifacts
+chrome-profile/
+report-extract.txt
+tmp_pdf_extract.vbs
+*.mkv
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# report
+實務專題.pdf
